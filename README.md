@@ -8,46 +8,58 @@ I’m especially interested in making AI recommendations easy to check, whether 
 
 ## Selected engineering work
 
-### [Asterline Research Assistant](https://github.com/bhargavramanamarchi/asterline-research-assistant)
-
-**Finds the policy that applies when documents disagree.** In the sample documents, a new policy cuts data retention from 60 days to 20. Asterline compares dates and replacement clauses, then checks the cited passages against the documents it retrieved.
-
-LangGraph routes questions to research or memory agents. The evaluation set covers **11 research cases and 4 memory cases**.
-
-`Python` `LangGraph` `ChromaDB` `Streamlit`  
-[Source](https://github.com/bhargavramanamarchi/asterline-research-assistant) · [Evaluation results](https://github.com/bhargavramanamarchi/asterline-research-assistant/blob/main/eval/results.json) · [Streamlit demo](https://asterline-research-assistant-pyjqd6vnhyxkpz5qsry7sp.streamlit.app/)
-
-### [Supply Market](https://github.com/bhargavramanamarchi/Supply-Market)
-
-**Ranks suppliers from a spoken or typed request.** A low price means little if a supplier can only fill half the order. I used Gemini to extract the buyer’s requirements and a scoring function to compare stock, budget, location and quality. Buyers can inspect the reasons for each match.
-
-`React` `TypeScript` `Supabase` `Gemini`  
-[Source](https://github.com/bhargavramanamarchi/Supply-Market) · [Matching logic](https://github.com/bhargavramanamarchi/Supply-Market/blob/main/frontend/src/services/geminiService.ts) · [Live demo](https://supply-market.vercel.app/)
-
-### [SentinelVoice AI](https://github.com/bhargavramanamarchi/sentinel-voice-ai-murf-ai)
-
-**Helps people recognize warning signs in a suspicious call or message.** I co-built a Gradio app that accepts voice or text, uses Gemini to explain potential scam tactics and reads the guidance aloud with Murf.
-
-`Python` `Gradio` `Gemini` `Murf AI`  
-[Source](https://github.com/bhargavramanamarchi/sentinel-voice-ai-murf-ai) · [Voice workflow](https://github.com/bhargavramanamarchi/sentinel-voice-ai-murf-ai/blob/main/app.py) · [Hugging Face Space](https://huggingface.co/spaces/Bhargav-06/SentinelAi)
-
-### [Personal Expense Tracker](https://github.com/bhargavramanamarchi/expense-tracker)
-
-**Keeps spending records on the device between sessions.** I separated screen state from storage using Provider and a repository that saves expenses as JSON. Tests cover invalid amounts, data conversion and dashboard startup.
-
-`Flutter` `Dart` `Provider` `SharedPreferences`  
-[Source](https://github.com/bhargavramanamarchi/expense-tracker) · [Storage code](https://github.com/bhargavramanamarchi/expense-tracker/blob/main/lib/expense_tracker/data/expense_repository.dart) · [Tests](https://github.com/bhargavramanamarchi/expense-tracker/tree/main/test)
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://asterline-research-assistant-pyjqd6vnhyxkpz5qsry7sp.streamlit.app/"><img src="assets/work/research.svg" width="100%" alt="Asterline Research Assistant — Open demo"></a>
+<p>Resolves conflicting policies by checking dates and citations. The evaluation set covers 11 research cases and 4 memory cases.</p>
+<p><sub>Python · LangGraph · ChromaDB</sub></p>
+<a href="https://github.com/bhargavramanamarchi/asterline-research-assistant">Source</a> · <a href="https://github.com/bhargavramanamarchi/asterline-research-assistant/blob/main/eval/results.json">Evaluation results</a> · <a href="https://asterline-research-assistant-pyjqd6vnhyxkpz5qsry7sp.streamlit.app/">Streamlit demo</a>
+</td>
+<td width="50%" valign="top">
+<a href="https://supply-market.vercel.app/"><img src="assets/work/sourcing.svg" width="100%" alt="Supply Market — Open demo"></a>
+<p>Turns voice or text into a ranked supplier list. The scoring function checks stock, budget, location and quality, then explains each match.</p>
+<p><sub>React · TypeScript · Supabase · Gemini</sub></p>
+<a href="https://github.com/bhargavramanamarchi/Supply-Market">Source</a> · <a href="https://github.com/bhargavramanamarchi/Supply-Market/blob/main/frontend/src/services/geminiService.ts">Matching logic</a> · <a href="https://supply-market.vercel.app/">Live demo</a>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://huggingface.co/spaces/Bhargav-06/SentinelAi"><img src="assets/work/voice.svg" width="100%" alt="SentinelVoice AI — Open demo"></a>
+<p>A team project that explains potential scam tactics in a call or message. Users can type or speak and hear the guidance aloud.</p>
+<p><sub>Python · Gemini · Gradio · Murf AI</sub></p>
+<a href="https://github.com/bhargavramanamarchi/sentinel-voice-ai-murf-ai">Source</a> · <a href="https://github.com/bhargavramanamarchi/sentinel-voice-ai-murf-ai/blob/main/app.py">Voice workflow</a> · <a href="https://huggingface.co/spaces/Bhargav-06/SentinelAi">Hugging Face Space</a>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/bhargavramanamarchi/expense-tracker"><img src="assets/work/expenses.svg" width="100%" alt="Personal Expense Tracker — View code"></a>
+<p>Stores expenses locally between sessions. Tests cover invalid amounts, JSON conversion and dashboard startup.</p>
+<p><sub>Flutter · Dart · Provider · SharedPreferences</sub></p>
+<a href="https://github.com/bhargavramanamarchi/expense-tracker">Source</a> · <a href="https://github.com/bhargavramanamarchi/expense-tracker/blob/main/lib/expense_tracker/data/expense_repository.dart">Storage code</a> · <a href="https://github.com/bhargavramanamarchi/expense-tracker/tree/main/test">Tests</a>
+</td>
+</tr>
+</table>
 
 ## Technology I work with
 
-| Area | Tools and techniques |
-| --- | --- |
-| Languages | JavaScript, TypeScript, Python, Dart |
-| Frontend | React, HTML, CSS, Flutter |
-| Backend | Node.js, Express, Flask |
-| Data | SQL, Supabase, ChromaDB |
-| Applied AI | Retrieval-augmented generation (RAG), LangGraph, LLM integration, prompt design |
-| Development | Git, GitHub, VS Code, Vercel, Hugging Face Spaces |
+**Languages**
+
+<img src="assets/skills/javascript.svg" height="36" alt="JavaScript"> <img src="assets/skills/typescript.svg" height="36" alt="TypeScript"> <img src="assets/skills/python.svg" height="36" alt="Python"> <img src="assets/skills/dart.svg" height="36" alt="Dart">
+
+**Frontend & mobile**
+
+<img src="assets/skills/react.svg" height="36" alt="React"> <img src="assets/skills/html5.svg" height="36" alt="HTML"> <img src="assets/skills/css3.svg" height="36" alt="CSS"> <img src="assets/skills/flutter.svg" height="36" alt="Flutter">
+
+**Backend & data**
+
+<img src="assets/skills/nodejs.svg" height="36" alt="Node.js"> <img src="assets/skills/express.svg" height="36" alt="Express"> <img src="assets/skills/flask.svg" height="36" alt="Flask"> <img src="assets/skills/sql.svg" height="36" alt="SQL"> <img src="assets/skills/supabase.svg" height="36" alt="Supabase"> <img src="assets/skills/chroma.svg" height="36" alt="ChromaDB">
+
+**Applied AI**
+
+<img src="assets/skills/graph.svg" height="36" alt="LangGraph"> <img src="assets/skills/rag.svg" height="36" alt="RAG"> <img src="assets/skills/llm.svg" height="36" alt="LLM integration"> <img src="assets/skills/prompt.svg" height="36" alt="Prompt design">
+
+**Developer tools**
+
+<img src="assets/skills/git.svg" height="36" alt="Git"> <img src="assets/skills/github.svg" height="36" alt="GitHub"> <img src="assets/skills/vscode.svg" height="36" alt="VS Code"> <img src="assets/skills/vercel.svg" height="36" alt="Vercel"> <img src="assets/skills/huggingface.svg" height="36" alt="Hugging Face">
 
 I’ve also studied Java, MongoDB and LangChain.
 
