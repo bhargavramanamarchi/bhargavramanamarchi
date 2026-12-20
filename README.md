@@ -1,63 +1,70 @@
-<a href="https://myportfolio-lemon-seven-17.vercel.app/"><img src="assets/orbit.svg" width="100%" alt="Bhargav Ramana Marchi — AI/ML and full-stack development"></a>
+<a href="https://myportfolio-lemon-seven-17.vercel.app/"><img src="assets/engineering.svg" width="100%" alt="Bhargav Ramana Marchi, full-stack and generative AI developer. Open to internships. I build search tools, voice assistants and automated workflows."></a>
 
-<a href="https://github.com/bhargavramanamarchi/asterline-research-assistant"><img src="assets/retention.svg" width="100%" alt="Asterline example. The 2026 policy sets a 20-day retention period, replacing the 60-day rule from 2025."></a>
+**[Portfolio](https://myportfolio-lemon-seven-17.vercel.app/)** · **[LinkedIn](https://www.linkedin.com/in/bhargav-marchi-a23b66395/)** · [Email](mailto:bhargavramanamarchi@gmail.com) · [All repositories](https://github.com/bhargavramanamarchi?tab=repositories)
 
-<p align="center">
-  <a href="https://myportfolio-lemon-seven-17.vercel.app/"><strong>Portfolio</strong></a> &nbsp; · &nbsp;
-  <a href="https://github.com/bhargavramanamarchi?tab=repositories"><strong>Repositories</strong></a> &nbsp; · &nbsp;
-  <a href="https://www.linkedin.com/in/bhargav-marchi-a23b66395/"><strong>LinkedIn</strong></a> &nbsp; · &nbsp;
-  <a href="mailto:bhargavramanamarchi@gmail.com"><strong>Email</strong></a>
-</p>
+I’m a second-year **B.Tech Computer Science and Engineering** student at **NIAT Hyderabad**, graduating in **2029**. I build interfaces in **React**, write APIs in **Python and Node.js**, and use **LangGraph** to coordinate AI agents.
 
-I’m **Bhargav**, a computer science student at **NIAT Hyderabad**. I’m interested in what happens when an AI assistant has two plausible answers. In Asterline, I built a way to check which policy is still in force and show the passage that supports the answer. In Supply Market, I show buyers why a supplier matches their request.
+I’m especially interested in making AI recommendations easy to check, whether that means citing a policy or showing why a supplier fits an order.
 
-## Selected work
+## Selected engineering work
 
-<table>
-<tr>
-<td width="50%" valign="top">
-<a href="https://github.com/bhargavramanamarchi/asterline-research-assistant"><img src="assets/asterline-card.svg" width="100%" alt="Asterline Research Assistant — Answers policy questions with citations and checks which version of a document applies."></a>
-<p align="center"><a href="https://asterline-research-assistant-pyjqd6vnhyxkpz5qsry7sp.streamlit.app/"><strong>Live demo</strong></a> &nbsp; · &nbsp; <a href="https://github.com/bhargavramanamarchi/asterline-research-assistant">Source code</a></p>
-</td>
-<td width="50%" valign="top">
-<a href="https://github.com/bhargavramanamarchi/IntelliOps-AI"><img src="assets/intelliops-card.svg" width="100%" alt="IntelliOps AI — Simulates a purchasing workflow where AI agents check inventory, compare suppliers, and draft orders."></a>
-<p align="center"><a href="https://intelli-ops-ai.vercel.app/"><strong>Live demo</strong></a> &nbsp; · &nbsp; <a href="https://github.com/bhargavramanamarchi/IntelliOps-AI">Source code</a></p>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="https://github.com/bhargavramanamarchi/Supply-Market"><img src="assets/supply-market-card.svg" width="100%" alt="Supply Market — Matches buyers with suppliers from a spoken or typed request and explains each recommendation."></a>
-<p align="center"><a href="https://supply-market.vercel.app/"><strong>Live demo</strong></a> &nbsp; · &nbsp; <a href="https://github.com/bhargavramanamarchi/Supply-Market">Source code</a></p>
-</td>
-<td width="50%" valign="top">
-<a href="https://github.com/bhargavramanamarchi/resume-ai-project"><img src="assets/resume-ai-card.svg" width="100%" alt="ResumeAI — Compares a PDF résumé with a job description and suggests what to learn to close skill gaps."></a>
-<p align="center"><a href="https://resume-ai-project-sbgz.onrender.com/"><strong>Live demo</strong></a> &nbsp; · &nbsp; <a href="https://github.com/bhargavramanamarchi/resume-ai-project">Source code</a></p>
-</td>
-</tr>
-</table>
+### [Asterline Research Assistant](https://github.com/bhargavramanamarchi/asterline-research-assistant)
 
-<details>
-<summary><strong>See the four apps in action</strong></summary>
+**Finds the policy that applies when documents disagree.** In the sample documents, a new policy cuts data retention from 60 days to 20. Asterline compares dates and replacement clauses, then checks the cited passages against the documents it retrieved.
 
-<h3><a href="https://github.com/bhargavramanamarchi/asterline-research-assistant">Asterline Research Assistant</a></h3>
-<a href="https://asterline-research-assistant-pyjqd6vnhyxkpz5qsry7sp.streamlit.app/"><img src="assets/asterline.jpg" width="100%" alt="Sample research questions and document search in Asterline"></a>
+LangGraph routes questions to research or memory agents. The evaluation set covers **11 research cases and 4 memory cases**.
 
-<h3><a href="https://github.com/bhargavramanamarchi/IntelliOps-AI">IntelliOps AI</a></h3>
-<a href="https://intelli-ops-ai.vercel.app/"><img src="assets/intelliops.jpg" width="100%" alt="IntelliOps procurement workflow overview"></a>
+`Python` `LangGraph` `ChromaDB` `Streamlit`  
+[Source](https://github.com/bhargavramanamarchi/asterline-research-assistant) · [Evaluation results](https://github.com/bhargavramanamarchi/asterline-research-assistant/blob/main/eval/results.json) · [Streamlit demo](https://asterline-research-assistant-pyjqd6vnhyxkpz5qsry7sp.streamlit.app/)
 
-<h3><a href="https://github.com/bhargavramanamarchi/Supply-Market">Supply Market</a></h3>
-<a href="https://supply-market.vercel.app/"><img src="assets/supply-market.jpg" width="100%" alt="Supply Market landing page with buyer and seller dashboards"></a>
+### [Supply Market](https://github.com/bhargavramanamarchi/Supply-Market)
 
-<h3><a href="https://github.com/bhargavramanamarchi/resume-ai-project">ResumeAI</a></h3>
-<a href="https://resume-ai-project-sbgz.onrender.com/"><img src="assets/resume-ai.jpg" width="100%" alt="ResumeAI résumé upload form"></a>
+**Ranks suppliers from a spoken or typed request.** A low price means little if a supplier can only fill half the order. I used Gemini to extract the buyer’s requirements and a scoring function to compare stock, budget, location and quality. Buyers can inspect the reasons for each match.
 
-</details>
+`React` `TypeScript` `Supabase` `Gemini`  
+[Source](https://github.com/bhargavramanamarchi/Supply-Market) · [Matching logic](https://github.com/bhargavramanamarchi/Supply-Market/blob/main/frontend/src/services/geminiService.ts) · [Live demo](https://supply-market.vercel.app/)
 
-## More projects
+### [SentinelVoice AI](https://github.com/bhargavramanamarchi/sentinel-voice-ai-murf-ai)
 
-- **[SmartSupport AI](https://github.com/bhargavramanamarchi/SmartSupport-AI)** lets shoppers describe what they need and ask follow-up questions about products. [Live demo](https://smart-support-ai-eight.vercel.app/)
-- **[Sentinel Voice AI](https://github.com/bhargavramanamarchi/sentinel-voice-ai-murf-ai)** gives spoken guidance to people facing suspected scams. I built it for the Murf AI Hackathon.
-- **[ArthaMind AI](https://github.com/bhargavramanamarchi/ArthaMind-AI)** pairs a personal finance chatbot with calculators for Indian users.
-- **[Expense Tracker](https://github.com/bhargavramanamarchi/expense-tracker)** tracks spending in Flutter and stores transactions locally.
+**Helps people recognize warning signs in a suspicious call or message.** I co-built a Gradio app that accepts voice or text, uses Gemini to explain potential scam tactics and reads the guidance aloud with Murf.
 
-[Browse all repositories →](https://github.com/bhargavramanamarchi?tab=repositories)
+`Python` `Gradio` `Gemini` `Murf AI`  
+[Source](https://github.com/bhargavramanamarchi/sentinel-voice-ai-murf-ai) · [Voice workflow](https://github.com/bhargavramanamarchi/sentinel-voice-ai-murf-ai/blob/main/app.py) · [Hugging Face Space](https://huggingface.co/spaces/Bhargav-06/SentinelAi)
+
+### [Personal Expense Tracker](https://github.com/bhargavramanamarchi/expense-tracker)
+
+**Keeps spending records on the device between sessions.** I separated screen state from storage using Provider and a repository that saves expenses as JSON. Tests cover invalid amounts, data conversion and dashboard startup.
+
+`Flutter` `Dart` `Provider` `SharedPreferences`  
+[Source](https://github.com/bhargavramanamarchi/expense-tracker) · [Storage code](https://github.com/bhargavramanamarchi/expense-tracker/blob/main/lib/expense_tracker/data/expense_repository.dart) · [Tests](https://github.com/bhargavramanamarchi/expense-tracker/tree/main/test)
+
+## Technology I work with
+
+| Area | Tools and techniques |
+| --- | --- |
+| Languages | JavaScript, TypeScript, Python, Dart |
+| Frontend | React, HTML, CSS, Flutter |
+| Backend | Node.js, Express, Flask |
+| Data | SQL, Supabase, ChromaDB |
+| Applied AI | Retrieval-augmented generation (RAG), LangGraph, LLM integration, prompt design |
+| Development | Git, GitHub, VS Code, Vercel, Hugging Face Spaces |
+
+I’ve also studied Java, MongoDB and LangChain.
+
+## Currently exploring
+
+- Tracing multi-agent workflows in LangSmith to see where a wrong answer starts.
+- Testing how retrieval changes when two sources disagree or the question lacks context.
+
+## Contribution activity
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/bhargavramanamarchi/bhargavramanamarchi/output/snake-dark.svg">
+  <img alt="Bhargav’s GitHub contributions over the past year" src="https://raw.githubusercontent.com/bhargavramanamarchi/bhargavramanamarchi/output/snake.svg" width="100%">
+</picture>
+
+## Connect
+
+I’m looking for **software development internships** in full-stack engineering, generative AI and automation.
+
+[GitHub](https://github.com/bhargavramanamarchi) · [LinkedIn](https://www.linkedin.com/in/bhargav-marchi-a23b66395/) · [Portfolio](https://myportfolio-lemon-seven-17.vercel.app/) · [bhargavramanamarchi@gmail.com](mailto:bhargavramanamarchi@gmail.com)

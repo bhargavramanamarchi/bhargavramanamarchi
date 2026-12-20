@@ -1,0 +1,26 @@
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 280" width="1100" height="280" role="img" aria-labelledby="title">
+<title id="title">Bhargav Ramana Marchi — Full-stack and generative AI developer</title>
+<defs>
+  <radialGradient id="light" cx="83%" cy="44%" r="54%"><stop stop-color="#103c53"/><stop offset=".5" stop-color="#0c1e30"/><stop offset="1" stop-color="#0a111c"/></radialGradient>
+  <linearGradient id="glass" x2="1" y2=".5"><stop stop-color="#153858"/><stop offset="1" stop-color="#0e213d"/></linearGradient>
+  <linearGradient id="edge"><stop stop-color="#4c83ff"/><stop offset="1" stop-color="#53f5ff"/></linearGradient>
+  <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="11" cy="11" r="1.25" fill="#80d8ff" opacity=".24"/></pattern>
+  <path id="tile" d="M-108 -6L-12 -52Q0 -58 12 -52L108 -6Q120 0 108 6L12 52Q0 58 -12 52L-108 6Q-120 0 -108 -6Z"/>
+</defs>
+<rect width="1100" height="280" rx="20" fill="url(#light)"/>
+<rect x="730" y="10" width="352" height="260" fill="url(#dots)"/>
+<g font-family="Arial,Helvetica,sans-serif">
+  <circle cx="50" cy="48" r="10" fill="#5af4d6" opacity=".12"/><circle cx="50" cy="48" r="5" fill="#5af4d6"/>
+  <text x="70" y="54" fill="#85f6e5" font-size="17" font-weight="bold" letter-spacing="2.5">OPEN TO INTERNSHIPS</text>
+  <text x="39" y="130" fill="#f5f9ff" font-size="60" font-weight="bold" letter-spacing="-2.5" textLength="652" lengthAdjust="spacingAndGlyphs">Bhargav Ramana Marchi</text>
+  <text x="42" y="183" fill="#87deff" font-size="29" font-weight="bold">Full-Stack Developer  /  Generative AI</text>
+  <text x="43" y="236" fill="#c5d3e5" font-size="24">I build search tools, voice assistants and automated workflows.</text>
+</g>
+<g transform="translate(906 102)" stroke="url(#edge)" stroke-width="2" fill="url(#glass)">
+  <use xlink:href="#tile" y="80" opacity=".55"/><use xlink:href="#tile" y="40" opacity=".82"/>
+  <path d="M-85 20V59M85 20V59M0 54V90" stroke="#6eeaff" stroke-dasharray="3 5"/>
+  <use xlink:href="#tile" stroke-width="2.6"/>
+  <path d="M-26 -13L-49 0L-26 13M26 -13L49 0L26 13M11 -19L-11 19" fill="none" stroke="#b9f9ff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <g stroke="none" fill="#67ecff"><circle cx="-85" cy="59" r="4"/><circle cx="85" cy="59" r="4"/><circle cy="92" r="4"/></g>
+</g>
+</svg>

@@ -1,0 +1,43 @@
+name: Contribution snake
+
+on:
+  schedule:
+    - cron: "17 0,12 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/snake.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: contribution-snake
+  cancel-in-progress: false
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Generate both themes
+        uses: Platane/snk@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/snake.svg?palette=github-light&color_snake=#1464ce
+            dist/snake-dark.svg?palette=github-dark&color_snake=#56e4ff&color_dots=#161b22,#123553,#155f87,#188dc0,#58dbff
+
+      - name: Check generated files
+        run: |
+          test -s dist/snake.svg
+          test -s dist/snake-dark.svg
+
+      - name: Publish animation files
+        uses: peaceiris/actions-gh-pages@v4
+        with:
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          publish_branch: output
+          publish_dir: ./dist
+          keep_files: true
