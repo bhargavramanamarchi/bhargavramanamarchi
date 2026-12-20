@@ -6,6 +6,11 @@ I’m a second-year **B.Tech Computer Science and Engineering** student at **NIA
 
 I’m especially interested in making AI recommendations easy to check, whether that means citing a policy or showing why a supplier fits an order.
 
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/now-static.svg">
+  <img src="assets/now.svg" width="100%" alt="Right now · Full-stack development, generative AI, multi-agent projects, DSA practice and software testing.">
+</picture>
+
 ## Selected engineering work
 
 <table>
